@@ -1,0 +1,21 @@
+{
+  "name": "geonu-bae-marketing-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive portfolio website for Geonu Bae, Marketing Specialist.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "keywords": [
+    "portfolio",
+    "marketing",
+    "growth",
+    "seo",
+    "email-marketing"
+  ],
+  "author": "Geonu Bae",
+  "license": "UNLICENSED"
+}
